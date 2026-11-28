@@ -3,6 +3,8 @@
 GIS / 遥感 / WebGIS 方向的开发者。喜欢把完整的方法链做成**可复现、有展示力**的开源项目：既写 Python 遥感算法链（变化检测 / 面向对象分割 / SAR 粒度反演），也搭 PostGIS + Express 全栈系统，还把地理知识做成可玩、可看、可复现的网页——诗词地图、数字孪生、AI 涌现叙事、文明沙盘。
 
 > 🌏 项目大多围绕同一个问题：**怎么让地理知识变得可玩、可看、可复现。**
+>
+> 🗂 给老师：全部教学资源已按「课前导入 → 课堂互动 → 课后巩固 → 备考复习」整理为 **[地理教学工具箱](https://dingdjfjs-star.github.io/geo-toolbox/)**。
 
 Hi, I'm Infy — I build reproducible, demo-ready GIS & remote-sensing projects: self-written Python pipelines for change detection, OBIA segmentation and SAR inversion, a PostGIS + Express full-stack system, alongside playable web pieces from poetry maps to civilization sandboxes.
 

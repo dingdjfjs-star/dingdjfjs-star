@@ -23,7 +23,7 @@ Hi, I'm Infy — I build reproducible, demo-ready GIS & remote-sensing projects:
 
 | 项目 | 一句话简介 | 技术亮点 |
 |---|---|---|
-| **[WebGIS 全流程系统](https://github.com/dingdjfjs-star/webgis-fullstack)** | PostGIS 空间数据库 + Express API + Leaflet/Cesium 双前端：25 万 POI 六边形密度 / Moran's I / KNN 检索 + 流域 GB3838 水质监测 | 空间索引工程（KNN 100× 加速）· ST_AsMVT 矢量瓦片 · 16 接口集成测试 · 种子数据固定种子可复现 |
+| **[WebGIS 全流程系统](https://github.com/dingdjfjs-star/webgis-fullstack)** | PostGIS 空间数据库 + Express API + Leaflet/Cesium 双前端：福州 OSM 真实 POI 的六边形密度 / Moran's I / KNN 检索 + 流域 GB3838 水质监测（教学模拟时序） | OSM 真实数据管线（Overpass 抓取→清洗→入库）· 空间索引工程（KNN 100×）· ST_AsMVT 矢量瓦片 · 16 接口集成测试全绿 |
 | **[Cesium 校园数字孪生](https://github.com/dingdjfjs-star/cesium-campus-twin)** | CesiumJS 卫星图数字化的真实校园三维场景：数据驱动，换学校只改一个文件 | Cesium 1.144 · 三大渲染停摆避坑手册 · ECharts 联动 · 12 课互动教程 |
 | **[福鼎生态网络修复](https://github.com/dingdjfjs-star/fuding-eco-network)** ｜ [结果图库](https://dingdjfjs-star.github.io/fuding-eco-network/) | MSPA 源地 + 五因子阻力面 + MCR 廊道 + 廊道网络电路模拟：13 源地、78 条廊道（1512.8 km）→ 16 夹点 + 15 障碍点，输出修复优先级与措施决策表 | 虚拟超级源 Dijkstra（560 万节点）· 稀疏线性系统电路模拟 · 恢复增量法定障碍点（最高增益 51.5%）· 敏感性 Jaccard 0.42 · 全流程确定性逐位可复现 |
 | **[滩涂光伏选址](https://github.com/dingdjfjs-star/tidal-flat-pv-siting)** ｜ [结果图库](https://dingdjfjs-star.github.io/tidal-flat-pv-siting/) | 福鼎沿海滩涂光伏选址（白茶园选址姊妹篇）："山地适茶、沿海适光"——8 条否决性硬约束 + 6 因子模糊隶属度 AHP×熵权 + 三情景 + 太阳辐射产能估算 | 太阳几何数值积分产能模型（自检 f 符号校验）· GCR=0.40 覆盖系数 · 熵权敏感性 ±50% 扰动 · 核心发现：地面集中式仅 193 ha，渔光互补 135 MW 为唯一规模化路径 |
